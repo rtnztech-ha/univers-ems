@@ -1,0 +1,14 @@
+{
+  "domain": "univers_ems",
+  "name": "Univers EMS",
+  "categories": ["energy.solar_batteries", "energy.meters_monitoring"],
+  "codeowners": ["@rt530"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/rtnztech-ha/univers-ems",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/rtnztech-ha/univers-ems/issues",
+  "requirements": ["httpx"],
+  "version": "1.0.0"
+}

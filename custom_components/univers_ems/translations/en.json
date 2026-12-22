@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Univers EMS",
+        "description": "Use the same account as the Envision app portal.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "site": {
+        "title": "Choose a site",
+        "data": {
+          "site": "Site"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The portal rejected the sign-in. Check the username and password. After several failed attempts, wait a while before you try again.",
+      "cannot_connect": "Could not reach the portal. Check your internet connection and try again.",
+      "no_sites_found": "This account has no sites.",
+      "unknown": "Unexpected error. See the Home Assistant log for details."
+    },
+    "abort": {
+      "already_configured": "This site is already set up."
+    }
+  }
+}
